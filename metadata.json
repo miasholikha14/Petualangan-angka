@@ -1,0 +1,6 @@
+{
+  "name": "Petualangan Angka Ceria",
+  "description": "LKPD interaktif digital Matematika Kelas 1 SDN Susukanrejo I tentang materi mengurutkan bilangan 1 sampai 20 dengan permainan seru, ilustrasi ceria, dan penilaian otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
